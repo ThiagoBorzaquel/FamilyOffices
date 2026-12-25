@@ -1,0 +1,20 @@
+.language-switch {
+  display: flex;
+  margin-left: auto;
+  border: 1px solid var(--gold);
+  border-radius: 2px;
+}
+.language-switch a {
+  padding: 7px 8px;
+  font: 500 0.78rem 'IBM Plex Mono', monospace;
+  color: var(--bone);
+  text-decoration: none;
+}
+.language-switch a[aria-current="page"] {
+  background: var(--gold);
+  color: var(--ink);
+}
+.language-switch a:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  .header-inner { gap: 8px; padding-inline: 12px; flex-wrap: wrap; }
+}

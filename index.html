@@ -2,6 +2,16 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<script>
+  const entryUrl = new URL(location.href);
+  const browserLanguage = navigator.languages?.[0] || navigator.language || 'en';
+  if (entryUrl.searchParams.get('lang') !== 'pt' && !/^pt(?:-|$)/i.test(browserLanguage)) {
+    const englishUrl = new URL('bookfamillyoffice.html', entryUrl);
+    englishUrl.search = entryUrl.search;
+    englishUrl.hash = entryUrl.hash;
+    location.replace(englishUrl.href);
+  }
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Family Offices: Os Segredos da Riqueza Perpétua | Thiago Borzacchiello</title>
 <meta name="description" content="Como as grandes famílias, Médici, Rothschild, Rockefeller aprenderam a construir, preservar e transmitir patrimônio ao longo dos séculos. Descubra por que esse conhecimento está se tornando acessível a todos.">
@@ -679,6 +689,7 @@
     .mobile-cta .btn-primary{padding:13px 20px; font-size:0.82rem; white-space:nowrap;}
   }
 </style>
+<link rel="stylesheet" href="assets/language-switch.css">
 </head>
 <body>
 
@@ -693,7 +704,11 @@
       </svg>
       <span class="brand-text">Family Offices</span>
     </a>
-    <a class="header-cta" href="https://link.amazon/B0ctY8r2A" target="_blank" rel="noopener">Comprar na Amazon →</a>
+    <nav class="language-switch" aria-label="Idioma">
+      <a href="index.html?lang=pt" lang="pt-BR" hreflang="pt-BR" aria-label="Português do Brasil" aria-current="page">PT</a>
+      <a href="bookfamillyoffice.html" lang="en" hreflang="en" aria-label="English">EN</a>
+    </nav>
+    <a class="header-cta" href="https://www.amazon.com.br/dp/B0H8FDF6N5?th=1" target="_blank" rel="noopener">Comprar na Amazon →</a>
   </div>
 </header>
 
@@ -707,7 +722,7 @@
         <h1 id="hero-title">Family Offices<em>Os Segredos da Riqueza Perpétua</em></h1>
         <p class="hero-sub">Como as grandes famílias, Médici, Rothschild, Rockefeller aprenderam a construir, preservar e transmitir patrimônio ao longo dos séculos. E por que esse conhecimento, antes reservado a bilionários, está se tornando acessível a qualquer família disposta a organizá-lo.</p>
         <div class="hero-actions">
-          <a class="btn-primary" href="https://link.amazon/B0ctY8r2A" target="_blank" rel="noopener">
+          <a class="btn-primary" href="https://www.amazon.com.br/dp/B0H8FDF6N5?th=1" target="_blank" rel="noopener">
             Comprar o livro na Amazon
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
@@ -1004,7 +1019,7 @@
       </svg>
       <h2 id="final-cta-title">A verdadeira riqueza não é a que uma geração acumula. <em>É a que muitas gerações conseguem honrar.</em></h2>
       <p>Comece hoje a construir o legado que a sua família vai contar por gerações.</p>
-      <a class="btn-primary" href="https://link.amazon/B0ctY8r2A" target="_blank" rel="noopener">
+      <a class="btn-primary" href="https://www.amazon.com.br/dp/B0H8FDF6N5?th=1" target="_blank" rel="noopener">
         Comprar "Family Offices" na Amazon
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
@@ -1018,7 +1033,8 @@
   <div class="container">
     <div class="footer-inner">
       <span>© 2026 Thiago Borzacchiello. Todos os direitos reservados.</span>
-      <a href="https://link.amazon/B0ctY8r2A" target="_blank" rel="noopener">Ver o livro na Amazon →</a>
+      <a href="https://www.instagram.com/livrofamilyoffice/" target="_blank" rel="noopener">Instagram: @livrofamilyoffice</a>
+      <a href="https://www.amazon.com.br/dp/B0H8FDF6N5?th=1" target="_blank" rel="noopener">Ver o livro na Amazon →</a>
     </div>
     <p class="disclaimer">Este site tem finalidade informativa e promocional. O conteúdo do livro não constitui aconselhamento financeiro, jurídico ou tributário individualizado; consulte profissionais qualificados antes de tomar decisões sobre seu patrimônio.</p>
   </div>
@@ -1026,7 +1042,7 @@
 
 <div class="mobile-cta" role="complementary" aria-label="Comprar o livro">
   <span class="m-label"><strong>Family Offices</strong>Disponível na Amazon</span>
-  <a class="btn-primary" href="https://link.amazon/B0ctY8r2A" target="_blank" rel="noopener">Comprar →</a>
+  <a class="btn-primary" href="https://www.amazon.com.br/dp/B0H8FDF6N5?th=1" target="_blank" rel="noopener">Comprar →</a>
 </div>
 
 <script>
