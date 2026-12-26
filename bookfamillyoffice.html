@@ -524,18 +524,9 @@
     width:100%;
     aspect-ratio:1;
     border-radius:50%;
-    background:
-      radial-gradient(circle at 35% 30%, #2A4A5F, #142430 70%);
+    object-fit:cover;
     border:1px solid rgba(199,160,92,0.4);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-  }
-  .author-portrait .initials{
-    font-family:'Fraunces', serif;
-    font-style:italic;
-    font-size:2.6rem;
-    color:var(--gold-light);
+    display:block;
   }
   .author h2{
     font-size:clamp(1.6rem,2.6vw,2.1rem);
@@ -973,9 +964,7 @@
   <section class="author" aria-labelledby="author-title">
     <div class="container">
       <div class="author-grid">
-        <div class="author-portrait reveal" role="img" aria-label="Illustrative portrait of author Thiago Borzacchiello">
-          <span class="initials">TB</span>
-        </div>
+        <img class="author-portrait reveal" src="assets/foto-perfil.png" alt="Photo of author Thiago Borzacchiello" loading="lazy">
         <div class="reveal">
           <span class="role">About the author</span>
           <h2 id="author-title">Thiago Borzacchiello</h2>
@@ -1023,7 +1012,7 @@
   <div class="container">
     <div class="footer-inner">
       <span>© 2026 Thiago Borzacchiello. All rights reserved.</span>
-      <a href="https://www.instagram.com/livrofamilyoffice/" target="_blank" rel="noopener">Instagram: @livrofamilyoffice</a>
+      <a href="https://www.instagram.com/livrofamilyoffice/" target="_blank" rel="noopener"><img src="assets/instagram.svg" width="20" height="20" alt="" style="display:inline-block; vertical-align:middle"> Instagram: @livrofamilyoffice</a>
       <a href="https://www.amazon.com/dp/B0H8ZYF341?th=1" target="_blank" rel="noopener">View the book on Amazon →</a>
     </div>
     <p class="disclaimer">This website is for informational and promotional purposes only. The book's content does not constitute individualized financial, legal, or tax advice; consult qualified professionals before making decisions about your estate.</p>

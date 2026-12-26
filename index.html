@@ -534,18 +534,9 @@
     width:100%;
     aspect-ratio:1;
     border-radius:50%;
-    background:
-      radial-gradient(circle at 35% 30%, #2A4A5F, #142430 70%);
+    object-fit:cover;
     border:1px solid rgba(199,160,92,0.4);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-  }
-  .author-portrait .initials{
-    font-family:'Fraunces', serif;
-    font-style:italic;
-    font-size:2.6rem;
-    color:var(--gold-light);
+    display:block;
   }
   .author h2{
     font-size:clamp(1.6rem,2.6vw,2.1rem);
@@ -983,9 +974,7 @@
   <section class="author" aria-labelledby="author-title">
     <div class="container">
       <div class="author-grid">
-        <div class="author-portrait reveal" role="img" aria-label="Retrato ilustrativo do autor Thiago Borzacchiello">
-          <span class="initials">TB</span>
-        </div>
+        <img class="author-portrait reveal" src="assets/foto-perfil.png" alt="Foto do autor Thiago Borzacchiello" loading="lazy">
         <div class="reveal">
           <span class="role">Sobre o autor</span>
           <h2 id="author-title">Thiago Borzacchiello</h2>
@@ -1033,7 +1022,7 @@
   <div class="container">
     <div class="footer-inner">
       <span>© 2026 Thiago Borzacchiello. Todos os direitos reservados.</span>
-      <a href="https://www.instagram.com/livrofamilyoffice/" target="_blank" rel="noopener">Instagram: @livrofamilyoffice</a>
+      <a href="https://www.instagram.com/livrofamilyoffice/" target="_blank" rel="noopener"><img src="assets/instagram.svg" width="20" height="20" alt="" style="display:inline-block; vertical-align:middle"> Instagram: @livrofamilyoffice</a>
       <a href="https://www.amazon.com.br/dp/B0H8FDF6N5?th=1" target="_blank" rel="noopener">Ver o livro na Amazon →</a>
     </div>
     <p class="disclaimer">Este site tem finalidade informativa e promocional. O conteúdo do livro não constitui aconselhamento financeiro, jurídico ou tributário individualizado; consulte profissionais qualificados antes de tomar decisões sobre seu patrimônio.</p>
